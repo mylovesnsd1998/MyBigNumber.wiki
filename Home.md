@@ -1,7 +1,11 @@
 #include <stdio.h>
+
 #include <string.h>
+
 int main()
+
 {
+
 	char* a = "12323598352";
 	char* b = "8";
 	size_t a_len = strlen(a), b_len = strlen(b);
